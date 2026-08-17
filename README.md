@@ -1,3 +1,5 @@
+
+
 # QnABotOnWechat
 A sample to integrate with QnA Maker and Wechat public account 
 
@@ -18,7 +20,7 @@ QnA Maker一个定制化的免费问答机器人服务，用户可以提供一�
 
 1. 新建服务
 2. 填写一个常见问题地址（比如：https://www.azure.cn/support/faq/ ），或者是自己上传文件，或者自己编
-3. 然后点击Publish，记下knowledge base id和key
+3. 然后点击Publish，记下knowledge base id和key，并替换 ValuesController.cs 中的 knowledgebaseId 和 qnamakerSubscriptionKey 为你记下的值
 
 ## 创建API
 
